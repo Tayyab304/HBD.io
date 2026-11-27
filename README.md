@@ -67,6 +67,15 @@ University of Gujrat — Pakistan
 
 
 ## 🚀 Selected Projects
+
+**SecureRevea**\
+*Swift, SwiftUI, Keychain, LocalAuthentication, XCTest*
+
+- Built a protected-note prototype using Keychain Services and LocalAuthentication. The app hides the note when inactive and locks it when it enters the background.
+- Separated storage and authentication from the UI in a Swift package. Added XCTest checks for protected Keychain access and manually verified cancellation and passcode fallback on an iPhone.
+
+
+  
 **Bruce Health**\
 *Swift, SwiftUI, Core Data, CoreML, Barcode Scanning, Document Scanning*
 
